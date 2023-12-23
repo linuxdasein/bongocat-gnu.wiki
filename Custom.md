@@ -1,6 +1,6 @@
 # Custom mode
 
-In order to enable the custom mode, you need to set `mode` to `5`. The mode's settings are represented by the `"custom"` section in the config file.
+In order to enable the custom mode, you need to set `mode` to `custom`. The mode's settings are represented by the `"custom"` section in the config file.
 
 ## Creating custom configurations
 
